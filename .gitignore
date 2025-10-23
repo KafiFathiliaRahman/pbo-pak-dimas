@@ -1,0 +1,9 @@
+# Ignore system folders
+AppData/
+*.bin
+
+# Laragon or system junk
+vendor/
+node_modules/
+*.log
+.env
